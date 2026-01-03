@@ -1,0 +1,752 @@
+/*
+======================
+For - Big - Screen
+======================
+*/
+
+@media screen and (min-width: 1920px) {
+	.banner-area .container {
+		max-width: 1640px;
+	}
+}
+
+@media screen and (min-width: 1400px) {
+	.container {
+		max-width: 1320px;
+	}
+
+	.padding-left-calc {
+		padding-left: calc((100% - 1280px) / 2);
+	}
+
+	.footer-row {
+		--bs-gutter-x: 40px;
+	}
+}
+
+/*
+=======================
+For - Dextop - Screen
+=======================
+*/
+
+@media screen and (min-width: 1400px) and (max-width: 1539px) {
+	.fixed-links-div {
+		left: 20px;
+		width: 100px;
+		padding: 24px 0;
+	}
+
+	.main__links__ul {
+		width: 67px;
+		margin: auto;
+		border-radius: 13px;
+	}
+}
+
+/*
+====================================
+For -  Leptop/Mini Desktop - Screen
+====================================
+*/
+
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+	.time-role-span {
+		font-size: 12px;
+	}
+	.fixed-links-div {
+		left: 20px;
+		width: 100%;
+		padding: 0;
+		height: auto;
+		left: 0;
+		bottom: 0;
+		position: fixed;
+		top: auto;
+	}
+
+	.main__links__ul {
+		width: 100%;
+		margin: auto;
+		border-radius: 13px;
+		display: flex;
+		justify-content: space-around;
+		background: #0f1113;
+	}
+
+	.main__links__ul a {
+		margin: 0 !important;
+	}
+	.upcoming-title h2 {
+		font-size: 40px;
+	}
+}
+
+/*
+=============================
+For - Mini - Leptop - Screen
+=============================
+*/
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+	section.banner-area.position-relative {
+		overflow: hidden;
+		padding-top: 250px;
+	}
+
+	.fixed-links-div {
+		width: 90%;
+		left: 5%;
+		height: 90px;
+		padding: 0;
+		background: no-repeat;
+		top: auto;
+		bottom: 10px;
+		position: fixed;
+	}
+
+	.main__links__ul {
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		padding: 20px 0;
+	}
+
+	.main__links__ul li a {
+		margin: 0 !important;
+	}
+
+	.banner-video-slider {
+		margin-right: 0px;
+	}
+	.drag__text {
+		letter-spacing: 4px;
+		left: -105px;
+		font-size: 16px;
+		top: 68%;
+	}
+	.upcoming-movie-slider .owl-nav {
+		left: 0;
+		bottom: 0;
+		position: unset;
+		margin-top: 30px;
+	}
+	.trending-slider-item .watch__btn {
+		font-size: 12px;
+		padding: 12px 20px;
+		width: max-content;
+	}
+
+	.trending-slider .owl-nav {
+		right: 3%;
+	}
+	.video__title {
+		padding: 20px 0 25px;
+	}
+	.genere-slider .owl-nav {
+		position: unset;
+		margin: auto;
+		width: max-content;
+		margin-top: 30px;
+	}
+	.location__top {
+		flex-wrap: wrap;
+	}
+
+	.location__top h3 {
+		width: 100%;
+	}
+}
+
+/*
+=======================
+For - Ipad - Screen
+=======================
+*/
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+	section.banner-area.position-relative {
+		overflow: hidden;
+		padding-top: 250px;
+	}
+
+	.fixed-links-div {
+		width: 90%;
+		left: 5%;
+		height: 90px;
+		padding: 0;
+		background: no-repeat;
+		top: auto;
+		bottom: 10px;
+		position: fixed;
+	}
+
+	.main__links__ul {
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		padding: 20px 0;
+	}
+
+	.main__links__ul li a {
+		margin: 0 !important;
+	}
+
+	.banner-video-slider {
+		margin-right: 0px;
+		max-width: 457px;
+		margin-top: -10px;
+	}
+	.drag__text {
+		letter-spacing: 4px;
+		left: -105px;
+		font-size: 16px;
+		top: 68%;
+	}
+	.upcoming-movie-slider .owl-nav {
+		left: 0;
+		bottom: 0;
+		position: unset;
+		margin-top: 30px;
+	}
+	.trending-slider-item .watch__btn {
+		font-size: 12px;
+		padding: 12px 20px;
+		width: max-content;
+	}
+
+	.trending-slider .owl-nav {
+		right: 3%;
+	}
+	.video__title {
+		padding: 20px 0 25px;
+	}
+	.genere-slider .owl-nav {
+		position: unset;
+		margin: auto;
+		width: max-content;
+		margin-top: 30px;
+	}
+	.search__input {
+		display: none;
+	}
+
+	form.position-relative {
+	}
+
+	.search__btn {
+		position: unset;
+	}
+	.upcoming-title {
+		margin-bottom: 40px;
+	}
+
+	.upcoming__box__area {
+		padding: 80px 20px 65px;
+	}
+	.trending-title {
+		max-width: 70%;
+	}
+
+	.featured-image img {
+		width: 100%;
+		margin-bottom: 40px;
+	}
+
+	.featured-area {
+		padding: 75px 0 50px;
+	}
+
+	.title-btn-div2 {
+		flex-direction: column;
+		justify-content: flex-end !important;
+		align-items: end !important;
+	}
+
+	.cuples-btn-area button {
+		font-size: 16px;
+		height: 65px;
+	}
+
+	.footer-box.text-center {
+		margin-bottom: 20px;
+	}
+	.location__top {
+		flex-wrap: wrap;
+	}
+
+	.search-result-wrp {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 16px;
+	}
+
+	.latest-title h2 {
+		font-size: 30px;
+	}
+
+	.latest-title h2 span {
+		font-size: 16px;
+	}
+
+	.title-btn-div {
+	}
+
+	.upcoming-title h2 {
+		font-size: 36px;
+	}
+
+	.footer-links {
+		gap: 30px;
+	}
+}
+
+/*
+=======================
+For - Mobile - Screen
+=======================
+*/
+
+@media screen and (max-width: 767px) {
+	h2 {
+		font-size: 30px;
+	}
+
+	h2 span {
+		font-size: 18px;
+	}
+
+	.common-btn {
+		padding: 12px 25px;
+	}
+
+	.text-2xl {
+		font-size: 20px;
+	}
+
+	.text-base {
+		font-size: 13px;
+	}
+
+	.fixed-links-div {
+		display: none;
+	}
+
+	/* 
+    -------------------------
+    header-area start
+    -------------------------
+    */
+
+	/* 
+    ----------------------
+    BANNER-AREA START
+    ----------------------
+    */
+
+	.banner-image {
+		height: 600px;
+		object-fit: cover;
+		object-position: center;
+		border-radius: 8px;
+	}
+
+	.image__timeline {
+		left: 0;
+		bottom: 0;
+		padding: 15px;
+	}
+
+	.watch__play__btn {
+		flex-wrap: wrap;
+		gap: 15px;
+		padding-top: 30px;
+	}
+
+	.banner-video-slider {
+		margin-top: 0;
+		margin-right: 0;
+	}
+
+	.bannerVideoSlider .owl-nav {
+		gap: 20px;
+		position: relative;
+		margin-top: 72px;
+		left: 0;
+		bottom: initial;
+		justify-content: center;
+	}
+
+	.bannerVideoSlider .owl-nav button img {
+		width: 50px;
+		height: 50px;
+	}
+
+	.bannerVideoSlider .owl-nav::after {
+		font-size: 15px;
+		top: -30px;
+	}
+
+	.watch__play__btn a,
+	.watch__btn {
+		padding: 15px 16px;
+		width: 175px;
+		gap: 10px !important;
+		width: 100%;
+		justify-content: center;
+	}
+
+	.inr__timeline {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.inr__timeline li span {
+		width: 130px;
+		padding: 12px 13px;
+		margin-bottom: 0;
+		gap: 10px !important;
+	}
+
+	.banner-video-slider {
+		padding: 30px 0 0;
+	}
+
+	/* 
+    ----------------------------
+    LATEST-RELEASES-AREA START
+    ----------------------------
+    */
+
+	.latest-releases-area {
+		padding: 45px 0 60px;
+	}
+
+	.spacing-text {
+		font-size: 14px;
+	}
+
+	.drag__text {
+		left: -85px;
+		top: 210px;
+	}
+
+	.hover__overlay > button > img {
+		width: 45px !important;
+	}
+
+	/* 
+    ----------------------------
+    MOVIES-AREA START
+    ----------------------------
+    */
+
+	.movies-area {
+		padding: 40px 0 50px;
+	}
+
+	.upcoming__box__area {
+		padding: 35px 20px 35px;
+	}
+
+	.upcoming__box__area::after {
+		content: "";
+		position: absolute;
+		background-color: rgba(0, 0, 0, 0.5);
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		z-index: -1;
+	}
+
+	.upcoming-title {
+		margin-bottom: 94px;
+	}
+
+	.upcoming-title h2,
+	.upcoming-title h2 span {
+		text-shadow: 1px 1px 12px rgba(0, 0, 0, 0.8);
+	}
+
+	.upcoming-movie-slider .owl-nav {
+		left: 0;
+		bottom: initial;
+		top: -85px;
+		gap: 15px;
+	}
+
+	.common-nav .owl-nav button {
+		width: 40px;
+		height: 40px;
+		font-size: 18px !important;
+	}
+
+	.upcoming-movie-slider .owl-dots {
+		margin: 20px 0 20px;
+	}
+
+	.time-role-span {
+		font-size: 12px;
+	}
+
+	.trending-movies {
+		padding: 45px 0 0;
+	}
+
+	.trending-slider {
+		padding: 40px 20px 20px;
+	}
+
+	.trending-slider-item .watch__btn {
+		width: auto !important;
+		padding: 10px 16px;
+	}
+
+	.trending-slider .owl-nav {
+		top: -15px;
+		right: 8%;
+		gap: 10px;
+	}
+	.cuples-btn-area button {
+		width: 48%;
+	}
+
+	.cuples-btn-area {
+		flex-wrap: wrap;
+	}
+	section.banner-area.position-relative {
+		overflow: hidden;
+		padding-top: 50px;
+	}
+
+	.fixed-links-div {
+		width: 95%;
+		left: 2%;
+		height: 90px;
+		padding: 0;
+		background: no-repeat;
+		top: 140px;
+	}
+
+	.main__links__ul {
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		padding: 20px 0;
+	}
+
+	.main__links__ul li a {
+		margin: 0 !important;
+	}
+
+	.banner-video-slider {
+		margin-right: 0px;
+		max-width: 457px;
+		margin-top: -10px;
+	}
+	.drag__text {
+		letter-spacing: 4px;
+		left: -105px;
+		font-size: 16px;
+		top: 59%;
+	}
+	.upcoming-movie-slider .owl-nav {
+		left: 0;
+		bottom: 0;
+		position: unset;
+		margin-top: 30px;
+	}
+	.trending-slider-item .watch__btn {
+		font-size: 12px;
+		padding: 12px 20px;
+		width: max-content;
+	}
+
+	.trending-slider .owl-nav {
+		right: 3%;
+	}
+	.video__title {
+		padding: 20px 0 25px;
+	}
+	.genere-slider .owl-nav {
+		position: unset;
+		margin: auto;
+		width: max-content;
+		margin-top: 30px;
+	}
+	.search__input {
+		display: none;
+	}
+
+	form.position-relative {
+	}
+
+	.search__btn {
+		position: unset;
+	}
+	.upcoming-title {
+		margin-bottom: 40px;
+	}
+
+	.upcoming__box__area {
+		padding: 80px 20px 65px;
+	}
+	.trending-title {
+		max-width: 70%;
+	}
+
+	.featured-image img {
+		width: 100%;
+		margin-bottom: 40px;
+	}
+
+	.featured-area {
+		padding: 75px 0 50px;
+	}
+
+	.title-btn-div2 {
+		margin: auto;
+	}
+
+	.cuples-btn-area button {
+		font-size: 16px;
+		height: 65px;
+	}
+
+	.footer-box.text-center {
+		margin-bottom: 20px;
+	}
+	.sign-up-box form {
+		flex-direction: column;
+	}
+
+	.sign-up-box form input {
+		width: 100%;
+		padding: 15px 30px;
+	}
+
+	.footer-links {
+		flex-wrap: wrap;
+		gap: 28px;
+	}
+
+	.footer-links li a {
+		font-size: 16px;
+	}
+
+	.footer-area {
+		padding-bottom: 30px;
+	}
+
+	.footer-row {
+		padding-bottom: 35px;
+	}
+
+	.social__links {
+		justify-content: center;
+	}
+
+	.sign-up-box > h3 {
+		font-size: 24px;
+	}
+
+	.sign-up-box form button {
+		height: 50px;
+		padding: 10px;
+		padding-left: 35px;
+	}
+
+	.genere-area {
+		padding-bottom: 160px;
+	}
+
+	.genere-title {
+		flex-direction: column;
+		align-items: center !important;
+		justify-content: center !important;
+	}
+	.latest-slider-item h2 {
+		font-size: 40px;
+		top: -20px;
+	}
+	.video__box > span {
+		width: 100px;
+		height: 100px;
+	}
+
+	.video__box > div {
+		width: calc(100% - 100px);
+	}
+
+	.video__play {
+		max-width: 90px;
+	}
+	.location__top {
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.search-result-wrp {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 16px;
+	}
+
+	.latest-title h2 {
+		font-size: 30px;
+	}
+
+	.latest-title h2 span {
+		font-size: 16px;
+	}
+
+	.title-btn-div {
+	}
+
+	.upcoming-title h2 {
+		font-size: 36px;
+	}
+
+	.footer-links {
+		gap: 30px;
+	}
+	.select__blk,.src__box {
+		height: 50px;
+	}
+
+	.banner-main-area.v2 .watch__play__btn {
+		width: 100%;
+	}
+	.banner-main-area.v2 .image__timeline {
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		bottom: auto;
+		top: 50%;
+		transform: translateY(-50%);
+		gap: 20px;
+	}
+
+	.v2 ul.inr__timeline {
+		align-items: center;
+		justify-content: center;
+	}
+
+	a.more-btn {
+    height: 50px;
+    width: 170px;
+}
+
+.bg-gd {
+    padding-bottom: 70px;
+}
+}
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+}
+
+@media screen and (max-width: 575px) {
+}
